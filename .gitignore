@@ -1,0 +1,7 @@
+# 系统临时与缓存文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
